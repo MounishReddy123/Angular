@@ -1,0 +1,21 @@
+{{titele}}
+
+<img [src]="imagepath">
+
+<input type="text" [(ngModel)]="username" placeholder="username" name="username">
+
+{{username}}
+
+<button (click)="toggleDiscable()" >hi iam visible</button>
+<button [disabled]="isdisabled"  (click)="toggleDiscable()">
+     <span *ngIf="isdisabled">Hi, I am visible</span>
+
+
+</button>
+
+
+
+
+
+{{isdisabled}}
+
